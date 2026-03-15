@@ -1,0 +1,24 @@
+Terms of Service for Pulse
+
+Last Updated: March 15, 2026
+
+1. Acceptance of Terms
+By using Pulse ("the Bot"), you agree to follow these Terms of Service. If you do not agree with these terms, you should not use the Bot.
+
+2. Description of Service
+Pulse is a Discord bot designed to provide server utilities, fun commands, and moderation tools within Discord servers.
+
+3. Proper Use
+Users agree to use the Bot in a respectful and lawful manner. Abuse of the Bot, including attempts to exploit, spam, or disrupt its functionality, may result in restricted access.
+
+4. Availability
+Pulse is provided "as is". The developer makes no guarantees regarding uptime, availability, or performance. The Bot may be updated, modified, or discontinued at any time.
+
+5. Limitation of Liability
+The developer of Pulse is not responsible for any damages, losses, or issues resulting from the use or inability to use the Bot.
+
+6. Changes to Terms
+These Terms of Service may be updated at any time. Continued use of the Bot after changes means you accept the updated terms.
+
+7. Contact
+For questions or concerns regarding these terms, please contact the bot developer through Discord.
