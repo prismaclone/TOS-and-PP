@@ -1,0 +1,32 @@
+Privacy Policy for Pulse
+
+Last Updated: March 15, 2026
+
+1. Information Collected
+Pulse may temporarily process the following information provided by Discord:
+
+• User IDs
+• Server IDs
+• Channel IDs
+• Command inputs
+• Basic server information
+
+This data is only used to execute commands and provide bot functionality.
+
+2. Data Storage
+Pulse does not permanently store personal user data unless required for specific bot features. Any stored information is limited to what is necessary for the bot to operate.
+
+3. Data Sharing
+Pulse does not sell, trade, or share user data with third parties.
+
+4. Security
+Reasonable measures are taken to ensure that any data handled by the Bot is kept secure.
+
+5. User Rights
+Users may request removal of any stored data related to them by contacting the bot developer.
+
+6. Changes to This Policy
+This Privacy Policy may be updated periodically. Continued use of the Bot means you accept the updated policy.
+
+7. Contact
+For privacy-related questions, please contact the developer through Discord.
